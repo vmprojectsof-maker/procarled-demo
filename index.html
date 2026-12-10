@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pro CarLed | Iluminación automotriz premium en Honduras</title>
+  <meta name="description" content="Bombillos LED, neblineros y proyectores para tu carro. Envío gratis a todo Honduras, pagás al recibir y 1 año de garantía." />
+  <meta name="theme-color" content="#0b0c10" />
+  <meta property="og:title" content="Pro CarLed | Iluminá más. Manejá con confianza." />
+  <meta property="og:description" content="Iluminación automotriz premium en Honduras. Envío gratis, pagás al recibir, 1 año de garantía." />
+  <meta property="og:image" content="https://procarled.net/cdn/shop/files/163448201.jpg?v=1768640067&width=1200" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0c10'/%3E%3Crect x='4' y='12' width='7' height='7' fill='%23eef1f5'/%3E%3Crect x='12.5' y='12' width='7' height='7' fill='%23e31b23'/%3E%3Crect x='21' y='12' width='7' height='7' fill='%23eef1f5'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="https://procarled.net/cdn/shop/files/163448201.jpg?v=1768640067&width=2000" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-intro">
+
+  <!-- Intro: el logo se enciende como un faro -->
+  <div id="intro" aria-hidden="true">
+    <div class="intro-flash"></div>
+    <div class="intro-stack">
+      <div class="logo logo--xl">
+        <span class="logo-word"><span class="pro"><b>P</b><b>R</b><b>O</b></span><span class="car"><b>C</b><b>A</b><b>R</b></span></span>
+        <span class="logo-sq"><i></i><i class="r"></i><i></i></span>
+        <span class="intro-sweep"></span>
+      </div>
+      <p class="intro-tag">Iluminación automotriz premium</p>
+    </div>
+    <span class="intro-lamp intro-lamp--l"></span><span class="intro-lamp intro-lamp--r"></span>
+    <button class="intro-skip" type="button">Saltar intro</button>
+  </div>
+
+  <div class="cursor-light" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav-logo" href="#top" aria-label="Pro CarLed, inicio">
+      <span class="logo logo--sm"><span class="logo-word"><span class="pro">PRO</span><span class="car">CAR</span></span><span class="logo-sq"><i></i><i class="r"></i><i></i></span></span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#diferencia">La diferencia</a>
+      <a href="#mi-carro">¿Qué LED usa mi carro?</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#comprar">Cómo comprar</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn--accent nav-cta" data-wa="Hola Pro CarLed, quiero cotizar luces LED para mi carro." href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Pedir por WhatsApp</span>
+    </a>
+    <button class="nav-burger" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" aria-hidden="true">
+    <a href="#diferencia">La diferencia</a>
+    <a href="#mi-carro">¿Qué LED usa mi carro?</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#comprar">Cómo comprar</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO: al bajar, la noche pasa de halógeno a LED -->
+    <section id="hero" aria-label="Iluminá más">
+      <div class="hero-stage">
+        <img class="hero-photo" src="https://procarled.net/cdn/shop/files/163448201.jpg?v=1768640067&width=2000" alt="Pickup en un camino de noche con luces LED encendidas" fetchpriority="high" />
+        <div class="hero-tint"></div>
+        <div class="hero-beam"></div>
+        <canvas class="hero-dust" aria-hidden="true"></canvas>
+        <div class="hero-shade"></div>
+
+        <div class="hero-copy">
+          <div class="beat beat--a is-on">
+            <p class="beat-kicker">Así se ve la noche con halógeno</p>
+            <p class="beat-big">Luz amarilla.<br />Corta. Cansada.</p>
+          </div>
+          <div class="beat beat--b">
+            <p class="beat-kicker">Un cambio de bombillo</p>
+            <p class="beat-big">Otra noche<br />completamente.</p>
+          </div>
+          <div class="beat beat--c">
+            <h1 class="beat-big">Iluminá más.<br />Manejá con <span class="accent">confianza.</span></h1>
+            <p class="beat-sub">Bombillos LED, neblineros y proyectores para tu carro, con envío gratis a todo Honduras.</p>
+            <div class="beat-actions">
+              <a class="btn btn--accent" href="#catalogo">Ver luces LED</a>
+              <a class="btn btn--ghost" href="#mi-carro">¿Qué LED usa mi carro?</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-switch" aria-hidden="true">
+          <span>Halógeno</span>
+          <span class="hero-switch-track"><span class="hero-switch-knob"></span></span>
+          <span>LED</span>
+        </div>
+        <div class="scroll-hint" aria-hidden="true"><span></span>Bajá para encender</div>
+      </div>
+    </section>
+
+    <!-- Franja de confianza -->
+    <div class="trust" aria-label="Beneficios">
+      <div class="trust-track">
+        <div class="trust-set">
+          <span><svg viewBox="0 0 24 24"><use href="#i-shield"/></svg>Garantía de 1 año</span>
+          <span><svg viewBox="0 0 24 24"><use href="#i-cash"/></svg>Pagás al recibir</span>
+          <span><svg viewBox="0 0 24 24"><use href="#i-truck"/></svg>Envío gratis a todo Honduras</span>
+          <span><svg viewBox="0 0 24 24"><use href="#i-bolt"/></svg>Te decimos qué medida usa tu carro</span>
+        </div>
+        <div class="trust-set" aria-hidden="true">
+          <span><svg viewBox="0 0 24 24"><use href="#i-shield"/></svg>Garantía de 1 año</span>
+          <span><svg viewBox="0 0 24 24"><use href="#i-cash"/></svg>Pagás al recibir</span>
+          <span><svg viewBox="0 0 24 24"><use href="#i-truck"/></svg>Envío gratis a todo Honduras</span>
+          <span><svg viewBox="0 0 24 24"><use href="#i-bolt"/></svg>Te decimos qué medida usa tu carro</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comparador halógeno vs LED -->
+    <section id="diferencia" class="diff">
+      <div class="diff-text">
+        <h2 class="h2" data-split>Mirá la diferencia de noche.</h2>
+        <p class="lead" data-reveal>Arrastrá la línea. A la izquierda, el bombillo de fábrica. A la derecha, el mismo camino con LED Pro CarLed: luz blanca que llega más lejos y te deja ver la curva, la señal y el borde de la calle antes.</p>
+        <ul class="diff-points" data-reveal>
+          <li><strong>Luz blanca</strong> en lugar de amarilla, más parecida a la luz del día.</li>
+          <li><strong>Más alcance</strong> para ver con tiempo lo que viene.</li>
+          <li><strong>Menos cansancio</strong> en los viajes largos de noche.</li>
+        </ul>
+      </div>
+      <div class="compare" data-reveal>
+        <canvas class="compare-led"></canvas>
+        <canvas class="compare-hal"></canvas>
+        <span class="compare-tag compare-tag--l">Halógeno</span>
+        <span class="compare-tag compare-tag--r">LED Pro CarLed</span>
+        <div class="compare-handle" role="slider" tabindex="0" aria-label="Comparar halógeno y LED" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <span class="compare-grip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buscador de compatibilidad -->
+    <section id="mi-carro" class="finder">
+      <div class="finder-panel">
+        <div class="finder-form">
+          <h2 class="h2" data-split>¿Qué LED usa mi carro?</h2>
+          <p class="lead" data-reveal>Elegí marca, modelo y año. Te mostramos la medida exacta para luz baja, alta y neblineros, y te llevamos directo al producto.</p>
+          <div class="field" data-reveal>
+            <label for="f-marca">Marca</label>
+            <select id="f-marca"><option value="">Elegí la marca</option></select>
+          </div>
+          <div class="field" data-reveal>
+            <label for="f-modelo">Modelo</label>
+            <select id="f-modelo" disabled><option value="">Primero la marca</option></select>
+          </div>
+          <div class="field" data-reveal>
+            <label for="f-anio">Año</label>
+            <select id="f-anio" disabled><option value="">Primero el modelo</option></select>
+          </div>
+          <p class="finder-note">¿No aparece tu carro? <a href="#" data-wa="Hola Pro CarLed, ¿qué LED usa mi carro? Marca: , Modelo: , Año: " target="_blank" rel="noopener">Escribinos por WhatsApp</a> con marca, modelo y año. La compatibilidad puede variar según versión o tipo de faro.</p>
+        </div>
+
+        <div class="finder-result" aria-live="polite">
+          <div class="lens" data-state="off">
+            <span class="lens-ring"></span>
+            <span class="lens-glow"></span>
+            <span class="lens-code">?</span>
+            <span class="lens-label">Tu medida</span>
+          </div>
+          <div class="finder-out">
+            <p class="finder-empty">Elegí tu carro y encendemos la medida que le queda.</p>
+            <div class="finder-hit" hidden>
+              <p class="finder-car"></p>
+              <div class="finder-slots"></div>
+              <div class="finder-buy">
+                <img alt="" />
+                <div>
+                  <p class="finder-prod"></p>
+                  <p class="price"><span class="price-now"></span> <s class="price-old"></s></p>
+                  <a class="btn btn--accent" href="#" target="_blank" rel="noopener">Pedir esta medida</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section id="catalogo" class="catalog">
+      <div class="catalog-head">
+        <h2 class="h2" data-split>Catálogo</h2>
+        <div class="chips" role="tablist" aria-label="Filtrar catálogo">
+          <button class="chip is-on" data-filter="todos" type="button">Todo</button>
+          <button class="chip" data-filter="bombillos" type="button">Bombillos LED</button>
+          <button class="chip" data-filter="proyectores" type="button">Proyectores</button>
+          <button class="chip" data-filter="neblineros" type="button">Neblineros</button>
+        </div>
+      </div>
+
+      <div class="catalog-grid">
+        <article class="hero-card" data-cat="bombillos">
+          <div class="hero-card-media">
+            <img class="hc-img" src="" alt="Bombillo LED Premium Pro CarLed" />
+            <span class="badge badge--accent">Oferta</span>
+          </div>
+          <div class="hero-card-body">
+            <p class="hc-kicker">Bombillo</p>
+            <h3 class="hc-title">LED Premium <span class="hc-code">H4</span></h3>
+            <p class="hc-use"></p>
+            <p class="price"><span class="price-now">L 2,400</span> <s class="price-old">L 2,800</s></p>
+            <p class="hc-label">Elegí tu medida</p>
+            <div class="sizes" role="radiogroup" aria-label="Medida del bombillo"></div>
+            <div class="hc-actions">
+              <a class="btn btn--accent hc-buy" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+              <a class="btn btn--ghost" href="#mi-carro">No sé mi medida</a>
+            </div>
+          </div>
+        </article>
+        <div class="products"></div>
+      </div>
+    </section>
+
+    <!-- Cómo comprar: la luz recorre el camino -->
+    <section id="comprar" class="road">
+      <h2 class="h2" data-split>Comprar es así de simple.</h2>
+      <div class="road-track">
+        <div class="road-line"><span class="road-fill"></span><span class="road-dot"></span></div>
+        <div class="road-step">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg>
+          <h3>Hacé tu pedido</h3>
+          <p>Por WhatsApp o desde el catálogo. Decinos tu carro y te confirmamos la medida.</p>
+        </div>
+        <div class="road-step">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>
+          <h3>Confirmamos tus datos</h3>
+          <p>Nombre, dirección y teléfono. Sin pagos por adelantado.</p>
+        </div>
+        <div class="road-step">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-truck"/></svg>
+          <h3>Recibí y pagá</h3>
+          <p>Te llega a la puerta, gratis en todo Honduras. Pagás cuando lo tenés en la mano.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section id="opiniones" class="reviews">
+      <div class="reviews-side">
+        <h2 class="h2" data-split>Lo que dicen de noche.</h2>
+        <p class="lead" data-reveal>Clientes reales de Pro CarLed. Mirá más instalaciones y pruebas en nuestro TikTok.</p>
+        <a class="btn btn--ghost" data-social="tiktok" href="#" target="_blank" rel="noopener" data-reveal>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tiktok"/></svg>Ver videos en TikTok
+        </a>
+      </div>
+      <div class="quote" data-reveal>
+        <div class="stars" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></div>
+        <blockquote class="quote-text"></blockquote>
+        <p class="quote-name"></p>
+        <div class="quote-nav">
+          <button type="button" class="qbtn" data-q="-1" aria-label="Opinión anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="quote-dots"></div>
+          <button type="button" class="qbtn" data-q="1" aria-label="Opinión siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section id="preguntas" class="faq">
+      <h2 class="h2" data-split>Preguntas frecuentes</h2>
+      <div class="faq-list">
+        <details class="faq-item" data-reveal>
+          <summary>¿Tengo que pagar antes?<span class="faq-x"></span></summary>
+          <div class="faq-a"><p>No. Hacés tu pedido y pagás al momento de recibirlo.</p></div>
+        </details>
+        <details class="faq-item" data-reveal>
+          <summary>¿El envío tiene costo?<span class="faq-x"></span></summary>
+          <div class="faq-a"><p>No. Tenemos envío gratis a todo Honduras.</p></div>
+        </details>
+        <details class="faq-item" data-reveal>
+          <summary>¿Cómo sé si le queda a mi carro?<span class="faq-x"></span></summary>
+          <div class="faq-a"><p>Usá el buscador <a href="#mi-carro">¿Qué LED usa mi carro?</a> o escribinos por WhatsApp con la marca, modelo y año de tu vehículo y te confirmamos la medida.</p></div>
+        </details>
+        <details class="faq-item" data-reveal>
+          <summary>¿Tienen garantía?<span class="faq-x"></span></summary>
+          <div class="faq-a"><p>Sí. Nuestros productos cuentan con 1 año de garantía.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contacto: armá tu mensaje -->
+    <section id="contacto" class="contact">
+      <div class="contact-copy">
+        <h2 class="h2 h2--xl" data-split>¿Qué carro tenés?</h2>
+        <p class="lead" data-reveal>Armá tu mensaje aquí y te llega listo a WhatsApp. Te respondemos con la medida y el precio.</p>
+        <div class="socials" data-reveal>
+          <a class="social" href="#" data-wa="Hola Pro CarLed, tengo una consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+          <a class="social" href="#" data-social="facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-fb"/></svg><span>Facebook</span></a>
+          <a class="social" href="#" data-social="tiktok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-tiktok"/></svg><span>TikTok</span></a>
+          <a class="social" href="#" data-social="email"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg><span>Correo</span></a>
+        </div>
+      </div>
+      <form class="builder" data-reveal novalidate>
+        <div class="builder-row">
+          <label><span>Marca</span><input name="marca" placeholder="Toyota" autocomplete="off" /></label>
+          <label><span>Modelo</span><input name="modelo" placeholder="Hilux" autocomplete="off" /></label>
+          <label class="sm"><span>Año</span><input name="anio" placeholder="2018" inputmode="numeric" maxlength="4" autocomplete="off" /></label>
+        </div>
+        <fieldset>
+          <legend>¿Qué te interesa?</legend>
+          <div class="toggles">
+            <label><input type="checkbox" name="need" value="luz baja" checked /><span>Luz baja</span></label>
+            <label><input type="checkbox" name="need" value="luz alta" /><span>Luz alta</span></label>
+            <label><input type="checkbox" name="need" value="neblineros" /><span>Neblineros</span></label>
+            <label><input type="checkbox" name="need" value="proyectores" /><span>Proyectores</span></label>
+          </div>
+        </fieldset>
+        <div class="builder-preview" aria-live="polite">
+          <span class="bubble-out"></span>
+        </div>
+        <button class="btn btn--accent btn--block" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <span class="logo logo--md"><span class="logo-word"><span class="pro">PRO</span><span class="car">CAR</span></span><span class="logo-sq"><i></i><i class="r"></i><i></i></span></span>
+      <p>Iluminación automotriz premium en Honduras.</p>
+    </div>
+    <div class="footer-cols">
+      <div><h4>Tienda</h4><a href="#catalogo">Catálogo</a><a href="#mi-carro">¿Qué LED usa mi carro?</a><a href="#comprar">Cómo comprar</a></div>
+      <div><h4>Ayuda</h4><a href="#preguntas">Garantía</a><a href="#preguntas">Envíos</a><a href="#preguntas">Pago al recibir</a></div>
+      <div><h4>Contacto</h4><a href="#" data-wa="Hola Pro CarLed, tengo una consulta." target="_blank" rel="noopener">WhatsApp</a><a href="#" data-social="facebook" target="_blank" rel="noopener">Facebook</a><a href="#" data-social="tiktok" target="_blank" rel="noopener">TikTok</a><a href="#" data-social="email" class="footer-mail"></a></div>
+    </div>
+    <p class="footer-legal">© 2026 Pro CarLed. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Chat flotante -->
+  <div class="chat" data-open="false">
+    <div class="chat-teaser" role="status">¿No sabés qué LED usa tu carro? <strong>Te ayudamos.</strong></div>
+    <div class="chat-panel" role="dialog" aria-label="Chat con Pro CarLed">
+      <div class="chat-head">
+        <span class="chat-avatar"><span class="logo-sq"><i></i><i class="r"></i><i></i></span></span>
+        <div><strong>Pro CarLed</strong><small>Te respondemos por WhatsApp</small></div>
+        <button class="chat-close" type="button" aria-label="Cerrar chat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="chat-body"></div>
+      <div class="chat-quick"></div>
+      <form class="chat-input">
+        <input type="text" placeholder="Escribí tu mensaje..." aria-label="Mensaje" />
+        <button type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2-7z"/></svg></button>
+      </form>
+    </div>
+    <button class="chat-fab" type="button" aria-label="Abrir chat">
+      <svg class="ico-wa" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
+      <svg class="ico-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Íconos -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.4 8.3-8 9-4.6-.7-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6h11v10h-11zM13.5 9.5h4l3 3.5V16h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4.5 13.5H12L11 22l8.5-11.5H12z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.8l2.8 6 6.5.6-4.9 4.4 1.4 6.4L12 17l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.6z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4a20 20 0 0 0-2.2-.1c-2.2 0-3.7 1.3-3.7 3.8v2.3H8v3h2.6V21z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16.6 3h-3v12.3a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.6a5.8 5.8 0 1 0 4.9 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4A4.4 4.4 0 0 1 16.6 3z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></symbol>
+  </svg>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
