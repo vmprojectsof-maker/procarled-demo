@@ -4,8 +4,8 @@
   const img = (file, v) => `https://procarled.net/cdn/shop/files/${file}?v=${v}&width=700`;
 
   window.PCL = {
-    // PENDIENTE: número de WhatsApp del negocio (formato 504XXXXXXXX). El sitio actual no lo publica.
-    WA: "50400000000",
+    // WhatsApp del negocio (formato 504XXXXXXXX): +504 8780-6073
+    WA: "50487806073",
     email: "uzuzgames@gmail.com",
     facebook: "https://www.facebook.com/share/1BPQffQdAu/",
     tiktok: "https://www.tiktok.com/@procarled",
