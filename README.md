@@ -23,8 +23,7 @@ Abrir http://localhost:5590 (necesita internet: fotos, fuentes y GSAP/Lenis vien
 
 ## Pendiente con el cliente
 
-1. **Número de WhatsApp.** El sitio actual no lo publica. Ponerlo en `data.js` (`WA`).
-   Mientras sea `50400000000`, los botones muestran el mensaje en un aviso en vez de abrir WhatsApp.
+1. WhatsApp: +504 8780-6073 (en `data.js`, `WA`). Ya abre WhatsApp con el mensaje listo.
 2. **Tabla de compatibilidad real.** La de `data.js` (`fitment`) es de ejemplo.
 3. **Fotos grandes.** La foto del hero mide 1000 px; con una de 2000 px o más se ve mucho mejor.
 4. Confirmar el correo de contacto (el de la política de privacidad es `uzuzgames@gmail.com`).
